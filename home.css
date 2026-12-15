@@ -1,0 +1,58 @@
+.hero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 120px 16px 150px;
+  overflow: hidden;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(rgba(16, 29, 59, 0.82), rgba(35, 61, 116, 0.75)), url("../images/VKS.jpg") center / cover;
+}
+.hero > :not(.hero-slides) { position: relative; z-index: 3; }
+.hero h1 {
+  max-width: 1000px;
+  margin-bottom: 18px;
+  font-size: clamp(2rem, 5.5vw, 3.8rem) !important;
+  line-height: 1.5;
+  text-shadow: 0 4px 24px rgba(0, 0, 0, 0.45);
+}
+.hero p { max-width: 640px; font-size: clamp(1rem, 2vw, 1.25rem); font-weight: 400 !important; color: rgba(255, 255, 255, 0.92); }
+.hero p::before { content: ""; display: block; width: 70px; height: 4px; margin: 0 auto 18px; background: var(--gold); border-radius: 4px; }
+.hero .btn { padding: 13px 38px; color: var(--navy) !important; background: var(--gold); border: 0; border-radius: 50px; box-shadow: 0 10px 24px rgba(242, 165, 22, 0.4); transition: 0.25s; }
+.hero .btn:hover { transform: translateY(-3px); background: #ffb92e; }
+
+/* Slideshow រូបសាលា */
+.hero-slides { position: absolute; inset: 0; z-index: 0; }
+.hero-slides .carousel-inner, .hero-slides .carousel-item { height: 100%; }
+.hero-slides img { width: 100%; height: 100%; object-fit: cover; animation: slow-zoom 8s ease-out forwards; }
+.hero-slides::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: linear-gradient(180deg, rgba(16, 29, 59, 0.7), rgba(16, 29, 59, 0.45) 45%, rgba(16, 29, 59, 0.85));
+}
+@keyframes slow-zoom { from { transform: scale(1); } to { transform: scale(1.12); } }
+
+.features { position: relative; z-index: 5; margin-top: -80px; margin-bottom: 70px; }
+.box {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  padding: 28px 30px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--navy);
+  background: #fff;
+  border-bottom: 5px solid var(--gold);
+  border-radius: 16px;
+  box-shadow: 0 16px 40px rgba(16, 29, 59, 0.2);
+  transition: 0.25s;
+}
+.box i { display: grid; place-items: center; flex: none; width: 52px; height: 52px; margin-right: 16px !important; font-size: 1.4rem; color: var(--navy); background: var(--gold-soft); border-radius: 14px; transition: 0.25s; }
+.box:hover { color: #fff; background: var(--navy); transform: translateY(-8px); }
+.box:hover i { color: var(--navy); background: var(--gold); }

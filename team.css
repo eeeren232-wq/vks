@@ -1,0 +1,47 @@
+/* រចនាសម្ព័ន្ធបុគ្គលិក */
+.org-title {
+  width: fit-content;
+  margin: 0 auto 20px;
+  padding: 6px 26px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #fff;
+  background: var(--navy);
+  border-radius: 50px;
+}
+
+/* បន្ទាត់ភ្ជាប់ពីកម្រិតមួយទៅកម្រិតមួយ */
+.org-line { width: 4px; height: 45px; margin: 12px auto; background: var(--gold); }
+
+.team-card { padding: 20px 10px; border-bottom: 5px solid var(--gold); }
+.team-card h5 { font-size: 1rem; font-weight: 700; color: var(--navy); }
+.team-card p { margin: 0; font-size: 0.9rem; color: #6c757d; }
+
+.team-photo {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 12px;
+  overflow: hidden;
+  font-size: 2.5rem;
+  color: var(--navy);
+  background: #fdf0d9;
+  border-radius: 50%;
+}
+.team-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+#director .team-photo { width: 130px; height: 130px; font-size: 4rem; }
+#director .team-card { border: 3px solid var(--gold); }
+
+/* គ្រូ ៧ នាក់ក្នុងមួយជួរ លើអេក្រង់ធំ */
+@media (min-width: 992px) {
+  .team-col-7 { flex: 0 0 auto; width: 14.2857%; }
+}
+
+.org-title { font-size: 1rem; letter-spacing: 0.3px; background: var(--navy); box-shadow: 0 6px 16px rgba(22, 41, 90, 0.25); }
+.org-line { background: linear-gradient(var(--gold), transparent); }
+.team-card { border: 1px solid var(--line); border-bottom: 4px solid var(--gold); }
+.team-photo { box-shadow: 0 0 0 4px #fff, 0 0 0 6px var(--gold-soft); }

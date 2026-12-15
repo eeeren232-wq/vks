@@ -1,0 +1,10 @@
+/* ឯកសារមេ - ហៅ CSS តាមផ្នែកនីមួយៗ */
+@import url("base.css");
+@import url("navbar.css");
+@import url("home.css");
+@import url("history.css");
+@import url("team.css");
+@import url("courses.css");
+@import url("contact.css");
+@import url("location.css");
+@import url("footer.css");

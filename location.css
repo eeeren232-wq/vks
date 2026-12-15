@@ -1,0 +1,7 @@
+.map-box {
+  padding: 12px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(35, 61, 116, 0.15);
+}
+.map-box iframe { display: block; height: 450px; border-radius: 10px; }
